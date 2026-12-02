@@ -1,7 +1,8 @@
 class Solution {
     public int nthUglyNumber(int n, int a, int b, int c) {
         long ab = lcm(a, b), ac = lcm(a, c), bc = lcm(b, c), abc = lcm(ab, c);
-        long lo = 1, hi = 2_000_000_000L;
+        long lo = 1;
+        long hi = Math.min(2_000_000_000L, (long) n * Math.min(a, Math.min(b, c)));
         while (lo < hi) {
             long m = (lo + hi) >>> 1;
             if (m / a + m / b + m / c - m / ab - m / ac - m / bc + m / abc >= n) hi = m;
