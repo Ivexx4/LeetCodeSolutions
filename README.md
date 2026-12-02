@@ -62,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
