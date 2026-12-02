@@ -1,8 +1,5 @@
 import re
 class Solution:
     def isMatch(self, s: str, p: str) -> bool:
-        match = re.match("^"+p+"$",s)
-        if match:
-            return True
-        else:
-            return False
+        match = re.fullmatch(p,s)
+        return re.fullmatch(p, s) is not None
