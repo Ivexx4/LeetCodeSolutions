@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
@@ -66,4 +67,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0175-combine-two-tables) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
