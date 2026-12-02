@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 ## Linked List
 |  |
 | ------- |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 ## Sliding Window
 |  |
 | ------- |
@@ -43,4 +46,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
