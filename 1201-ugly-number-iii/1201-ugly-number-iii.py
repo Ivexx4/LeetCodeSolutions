@@ -1,5 +1,4 @@
 from math import lcm
-from random import choice
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
         def rec(low: int, high: int) -> int:
