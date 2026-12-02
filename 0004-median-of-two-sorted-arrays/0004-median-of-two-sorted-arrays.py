@@ -23,7 +23,7 @@ class Solution:
             if left1 <= right2 and left2 <= right1:
                 max_left = left1 if left1 > left2 else left2
                 if (m + n) & 1:
-                    return max_left
+                    return float(max_left)
                 min_right = right1 if right1 < right2 else right2
                 return (max_left + min_right) / 2.0
             elif left1 > right2:
