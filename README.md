@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0001-two-sum) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+## Enumeration
+|  |
+| ------- |
+| [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 <!---LeetCode Topics End-->
