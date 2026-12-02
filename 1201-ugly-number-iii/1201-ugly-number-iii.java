@@ -1,33 +1,19 @@
 class Solution {
-    private static final long LIM = 2_000_000_001L;
-
     public int nthUglyNumber(int n, int a, int b, int c) {
-        long A = a, B = b, C = c;
-        long ab = lcm(A, B), ac = lcm(A, C), bc = lcm(B, C);
-        long abc = lcm(ab, C);
-
-        long lo = 1;
-        long hi = Math.min(2_000_000_000L, n * Math.min(A, Math.min(B, C)));
-
+        long ab = lcm(a, b), ac = lcm(a, c), bc = lcm(b, c), abc = lcm(ab, c);
+        long lo = 1, hi = 2_000_000_000L;
         while (lo < hi) {
-            long mid = (lo + hi) >>> 1;
-            long cnt = mid / A + mid / B + mid / C
-                     - mid / ab - mid / ac - mid / bc
-                     + mid / abc;
-            if (cnt >= n) hi = mid;
-            else lo = mid + 1;
+            long m = (lo + hi) >>> 1;
+            if (m / a + m / b + m / c - m / ab - m / ac - m / bc + m / abc >= n) hi = m;
+            else lo = m + 1;
         }
         return (int) lo;
     }
 
-    private static long gcd(long x, long y) {
-        while (y != 0) { long t = x % y; x = y; y = t; }
-        return x;
-    }
-
-    // lcm com saturação, para evitar overflow (abc pode chegar a ~1e27)
     private static long lcm(long x, long y) {
-        long q = x / gcd(x, y);
-        return q > LIM / y ? LIM : q * y;
+        long p = x, q = y;
+        while (q != 0) { long t = p % q; p = q; q = t; }
+        long r = x / p;
+        return r > 2_000_000_001L / y ? 2_000_000_001L : r * y;
     }
 }
