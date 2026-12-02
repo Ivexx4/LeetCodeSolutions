@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0005-longest-palindromic-substring) |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 ## Sliding Window
 |  |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0005-longest-palindromic-substring) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Enumeration
 |  |
@@ -75,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
