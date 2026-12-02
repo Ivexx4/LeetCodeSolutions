@@ -3,6 +3,10 @@ from math import lcm
 
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
+        min_abc = min(a, b, c)
+        if min_abc == 1:
+            return n
+
         ab = lcm(a, b)
         ac = lcm(a, c)
         bc = lcm(b, c)
@@ -10,17 +14,17 @@ class Solution:
 
         def contar_multiplos(x: int) -> int:
             return (
-                (x // a)
-                + (x // b)
-                + (x // c)
-                - (x // ab)
-                - (x // ac)
-                - (x // bc)
-                + (x // abc)
+                x // a
+                + x // b
+                + x // c
+                - x // ab
+                - x // ac
+                - x // bc
+                + x // abc
             )
 
-        low = 1
-        high = n * min(a, b, c)
+        low = min_abc
+        high = n * min_abc
 
         while low < high:
             mid = (low + high) // 2
@@ -29,6 +33,4 @@ class Solution:
             else:
                 high = mid
 
-        # Quando low == high, já estamos no menor valor onde contar_multiplos(low) >= n,
-        # que corresponde exatamente ao n-ésimo "ugly number" (não é preciso rec2).
         return low
