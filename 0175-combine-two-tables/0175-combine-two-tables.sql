@@ -1,3 +1,4 @@
+/* Write your T-SQL query statement below */
 SELECT
     p.firstName,
     p.lastName,
