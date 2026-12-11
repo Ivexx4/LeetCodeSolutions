@@ -8,19 +8,20 @@ class Solution {
             return false;
         }
 
-        // pref[i] = menor índice em t que casa s[0..i]
+        // pref[i] = menor índice em t onde s[0..i] termina como subsequência (-1 se impossível)
         int[] pref = new int[n];
         Arrays.fill(pref, -1);
-        int j = 0;
+
+        int tp = 0;
         for (int i = 0; i < n; i++) {
-            while (j < m && t.charAt(j) != s.charAt(i)) {
-                j++;
+            while (tp < m && t.charAt(tp) != s.charAt(i)) {
+                tp++;
             }
-            if (j == m) {
+            if (tp == m) {
                 break;
             }
-            pref[i] = j;
-            j++;
+            pref[i] = tp;
+            tp++;
         }
 
         // Já é subsequência sem substituir nenhum caractere
@@ -28,36 +29,27 @@ class Solution {
             return true;
         }
 
-        // suff[k] = maior índice em t de onde começa o casamento de s[k..n-1]
-        int[] suff = new int[n];
-        Arrays.fill(suff, -1);
-        int r = m - 1;
-        for (int k = n - 1; k >= 0; k--) {
-            while (r >= 0 && t.charAt(r) != s.charAt(k)) {
-                r--;
-            }
-            if (r < 0) {
-                break;
-            }
-            suff[k] = r;
-            r--;
-        }
+        // rightStart = menor índice em t de onde começa o casamento de s[idx+1..n-1]
+        int rightStart = m;
 
-        // Testa substituir exatamente o caractere em idx
-        for (int idx = 0; idx < n; idx++) {
+        for (int idx = n - 1; idx >= 0; idx--) {
+            if (idx + 1 < n) {
+                if (rightStart == -1) {
+                    // Sufixo já falhou para um idx maior
+                } else {
+                    char need = s.charAt(idx + 1);
+                    int r = rightStart - 1;
+                    while (r >= 0 && t.charAt(r) != need) {
+                        r--;
+                    }
+                    rightStart = (r >= 0) ? r : -1;
+                }
+            }
+
             int leftEnd = (idx == 0) ? -1 : pref[idx - 1];
-            if (idx > 0 && leftEnd == -1) {
-                break;
-            }
+            boolean leftOk = (idx == 0) || (leftEnd != -1);
 
-            int rightStart = (idx == n - 1) ? m : suff[idx + 1];
-            if (idx < n - 1 && rightStart == -1) {
-                continue;
-            }
-
-            int minPos = leftEnd + 1;
-            int maxPos = rightStart - 1;
-            if (minPos <= maxPos) {
+            if (leftOk && rightStart != -1 && leftEnd + 1 <= rightStart - 1) {
                 return true;
             }
         }
