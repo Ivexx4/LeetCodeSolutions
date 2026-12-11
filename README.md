@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0010-regular-expression-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 | [3143-maximum-points-inside-the-square](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3143-maximum-points-inside-the-square) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0005-longest-palindromic-substring) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3983-subsequence-after-one-replacement](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
