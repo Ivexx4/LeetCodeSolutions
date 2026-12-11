@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [3143-maximum-points-inside-the-square](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3143-maximum-points-inside-the-square) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 ## Hash Table
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+| [3143-maximum-points-inside-the-square](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3143-maximum-points-inside-the-square) |
 ## Linked List
 |  |
 | ------- |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0010-regular-expression-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+| [3143-maximum-points-inside-the-square](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3143-maximum-points-inside-the-square) |
 ## Sliding Window
 |  |
 | ------- |
@@ -71,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1202-smallest-string-with-swaps) |
+| [3143-maximum-points-inside-the-square](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3143-maximum-points-inside-the-square) |
 ## Database
 |  |
 | ------- |
@@ -80,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [1201-ugly-number-iii](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/1201-ugly-number-iii) |
+| [3143-maximum-points-inside-the-square](https://github.com/Ivexx4/LeetCodeSolutions/tree/master/3143-maximum-points-inside-the-square) |
 ## Divide and Conquer
 |  |
 | ------- |
